@@ -1,0 +1,24 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< org.amazonaws.samples:movie-service >-----------------
+[INFO] Building movie-service 0.1.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.0.0:clean (default-clean) @ movie-service ---
+[INFO] Deleting /Users/jfescott/Library/CloudStorage/OneDrive-amazon.com/CODE/aws-appconfig-java-sample/target
+[INFO] 
+[INFO] --- resources:3.0.2:resources (default-resources) @ movie-service ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] Copying 1 resource
+[INFO] 
+[INFO] --- compiler:3.8.1:compile (default-compile) @ movie-service ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 11 source files to /Users/jfescott/Library/CloudStorage/OneDrive-amazon.com/CODE/aws-appconfig-java-sample/target/classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.277 s
+[INFO] Finished at: 2026-03-31T15:09:55-07:00
+[INFO] ------------------------------------------------------------------------
